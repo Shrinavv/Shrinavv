@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/shriyanshbole"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:shriyanshbole5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:shriyanshbole5+github@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -101,5 +101,5 @@
 ---
 
 <p align="center">
-  <i>📫 Reach me at shriyanshbole5@gmail.com — always open to collaborating on AI/ML, security, or full-stack projects.</i>
+  <i>📫 Reach me at shriyanshbole5+github@gmail.com — always open to collaborating on AI/ML, security, or full-stack projects.</i>
 </p>
